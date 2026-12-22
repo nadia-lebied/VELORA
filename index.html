@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VELORA - Discover exceptional luxury properties, villas and residences.">
+  <title>VELORA | Luxury Real Estate</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com"crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="navbar">
+    <a href="#home" class="logo">VELORA<span>.</span></a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#properties">Properties</a>
+      <a href="#about">Our Story</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-right">
+      <a href="#properties" class="nav-cta">Explore Collection ↗</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+
+      <div class="hero-content">
+        
+
+        <h1>Discover the Art of Luxury Living</h1>
+
+         <p> Exceptional properties, timeless architecture,
+          and elegant spaces designed for a life beyond expectations.</p>
+
+        <a href="#properties" class="gold-btn">
+          Explore Properties <span>→</span>
+        </a>
+      </div>
+
+      <div class="hero-footer">
+        <span>VELORA PRIVATE COLLECTION</span>
+        <span>SCROLL TO DISCOVER ↓</span>
+      </div>
+    </section>
+
+    <!-- SEARCH -->
+    <section class="search-section">
+      <div class="search-title">
+        <span class="eyebrow">YOUR NEXT ADDRESS</span>
+        <h2>Find Your Property</h2>
+      </div>
+
+      <form class="search-box" id="searchForm">
+
+        <div class="field">
+          <label for="location">Location</label>
+          <input id="location" type="text" placeholder="Enter a city...">
+        </div>
+
+        <div class="field">
+          <label for="type">Property Type</label>
+          <select id="type">
+            <option value="all">All Properties</option>
+            <option value="villa">Villas</option>
+            <option value="apartment">Apartments</option>
+            <option value="house">Houses</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="budget">Maximum Budget</label>
+          <select id="budget">
+            <option value="all">Any Budget</option>
+            <option value="500000">€500,000</option>
+            <option value="1000000">€1,000,000</option>
+            <option value="2000000">€2,000,000</option>
+            <option value="5000000">€5,000,000</option>
+          </select>
+        </div>
+
+        <button type="submit" class="search-btn">Search ↗</button>
+      </form>
+    </section>
+
+    <!-- PROPERTIES -->
+    <section class="properties section" id="properties">
+
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">THE ART OF SELECTION</span>
+          <h2>Signature Properties</h2>
+          <p>Exceptional spaces. Extraordinary possibilities.</p>
+        </div>
+        <span class="collection-number">01 — 03 / COLLECTION</span>
+      </div>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="villa">Villas</button>
+        <button class="filter-btn" data-filter="apartment">Apartments</button>
+        <button class="filter-btn" data-filter="house">Houses</button>
+      </div>
+
+      <div class="property-grid" id="propertyGrid">
+
+        <!-- PROPERTY 1 -->
+        <article class="property-card"
+          data-type="villa"
+          data-location="marrakech morocco"
+          data-price="1250000">
+
+          <div class="property-image">
+            <img src="https://www.villapremium.fr/images/data/01-2025/front-679b8f6e1587854a3.webp"
+              alt="Luxury villa in Marrakech" loading="lazy">
+
+            <span class="tag">EXCLUSIVE</span>
+            <button class="favorite-btn" aria-label="Add to favorites">♡</button>
+          </div>
+
+          <div class="property-info">
+            <span class="location">MARRAKECH, MOROCCO</span>
+            <h3>Villa Amara</h3>
+            <p class="price">1,250,000 MAD</p>
+
+            <div class="details">
+              <span>5 Bedrooms</span>
+              <span>4 Baths</span>
+              <span>420 m²</span>
+            </div>
+
+            <button class="details-btn">Discover Property ↗</button>
+          </div>
+        </article>
+
+        <!-- PROPERTY 2 -->
+        <article class="property-card"
+          data-type="apartment"
+          data-location="paris france"
+          data-price="850000">
+
+          <div class="property-image">
+            <img src="https://lh3.googleusercontent.com/64U92jZoLCf7oSWOFV3YV33dwPjNkEbMmqC-JDirLmhtehxf_nYlr1Tx32QAdWKFzLpy3mi_Dti3ZYkd9fbe-Enr_EdJ-9NtrLpnlw"
+              alt="Luxury apartment in Paris" loading="lazy">
+
+            <span class="tag">NEW LISTING</span>
+            <button class="favorite-btn" aria-label="Add to favorites">♡</button>
+          </div>
+
+          <div class="property-info">
+            <span class="location">PARIS, FRANCE</span>
+            <h3>Residence Élise</h3>
+            <p class="price">850,000 MAD</p>
+
+            <div class="details">
+              <span>3 Bedrooms</span>
+              <span>2 Baths</span>
+              <span>180 m²</span>
+            </div>
+
+            <button class="details-btn">Discover Property ↗</button>
+          </div>
+        </article>
+
+        <!-- PROPERTY 3 -->
+        <article class="property-card"
+          data-type="house"
+          data-location="casablanca morocco"
+          data-price="650000">
+
+          <div class="property-image">
+            <img src="https://www.decoactuelle.ma/wp-content/uploads/2018/11/IMG_3479-1.jpg"
+              alt="Contemporary home in Casablanca" loading="lazy">
+
+            <span class="tag">PRIVATE COLLECTION</span>
+            <button class="favorite-btn" aria-label="Add to favorites">♡</button>
+          </div>
+
+          <div class="property-info">
+            <span class="location">CASABLANCA, MOROCCO</span>
+            <h3>Maison Noémie</h3>
+            <p class="price">650,000 MAD</p>
+
+            <div class="details">
+              <span>4 Bedrooms</span>
+              <span>3 Baths</span>
+              <span>300 m²</span>
+            </div>
+
+            <button class="details-btn">Discover Property ↗</button>
+          </div>
+        </article>
+<!-- VELORA - 20 LUXURY PROPERTIES -->
+
+<!-- 1 -->
+<article class="property-card" data-type="villa" data-location="marrakech morocco" data-price="1500000">
+<div class="property-image">
+<img src="https://cdn.nightfallgroup.com/2025/02/1-1.jpg" alt="Villa Royal">
+<span class="tag">EXCLUSIVE</span><button class="favorite-btn">♡</button>
+</div>
+<div class="property-info">
+<span class="location">MARRAKECH, MOROCCO</span>
+<h3>Villa Royal</h3><p class="price">1,500,000 MAD</p>
+<div class="details"><span>5 Bedrooms</span><span>4 Baths</span><span>500 m²</span></div>
+<button class="details-btn">Discover Property ↗</button>
+</div></article>
+
+<!-- 2 -->
+<article class="property-card" data-type="villa" data-location="casablanca morocco" data-price="1800000">
+<div class="property-image">
+<img src="https://www.skallitek-construction.ma/wp-content/uploads/2026/11/dmksanmdsadsa.webp" alt="Villa Prestige">
+<span class="tag">PREMIUM</span><button class="favorite-btn">♡</button>
+</div>
+<div class="property-info">
+<span class="location">CASABLANCA, MOROCCO</span>
+<h3>Villa Prestige</h3><p class="price">1,800,000 MAD</p>
+<div class="details"><span>6 Bedrooms</span><span>5 Baths</span><span>600 m²</span></div>
+<button class="details-btn">Discover Property ↗</button>
+</div></article>
+
+<!-- 3 -->
+<article class="property-card" data-type="house" data-location="rabat morocco" data-price="750000">
+<div class="property-image">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAypopi-XlY2Q8FIP9ivgx9mCsZfXikTL1kUTOlj6pXw&s=10" alt="Maison Elegance">
+<span class="tag">NEW LISTING</span><button class="favorite-btn">♡</button>
+</div>
+<div class="property-info">
+<span class="location">RABAT, MOROCCO</span>
+<h3>studio elegant</h3><p class="price">750,000 MAD</p>
+<div class="details"><span>2 Bedrooms</span><span>1 Baths</span><span>320 m²</span></div>
+<button class="details-btn">Discover Property ↗</button>
+</div></article>
+
+<!-- 4 -->
+<article class="property-card" data-type="villa" data-location="tangier morocco" data-price="2200000">
+<div class="property-image">
+<img src="https://oumnoorconciergerie.com/images/properties/jardins-asilah/01.webp" alt="Villa Azure">
+<span class="tag">SEA VIEW</span><button class="favorite-btn">♡</button>
+</div>
+<div class="property-info">
+<span class="location">TANGIER, MOROCCO</span>
+<h3>Villa Azure</h3><p class="price">2,200,000 MAD</p>
+<div class="details"><span>6 Bedrooms</span><span>5 Baths</span><span>650 m²</span></div>
+<button class="details-btn">Discover Property ↗</button>
+</div></article>
+
+<!-- 5 -->
+<article class="property-card" data-type="apartment" data-location="marrakech morocco" data-price="450000">
+<div class="property-image">
+<img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/817181637.jpg?k=4620dc36c27ed0cbde0646b67d8c3604281a30d202f80efcc79d2f274330708d&o=" alt="Apartment Opale">
+<span class="tag">NEW LISTING</span><button class="favorite-btn">♡</button>
+</div>
+<div class="property-info">
+<span class="location">MARRAKECH, MOROCCO</span>
+<h3>Apartment Opale</h3><p class="price">450,000 MAD</p>
+<div class="details"><span>2 Bedrooms</span><span>2 Baths</span><span>150 m²</span></div>
+<button class="details-btn">Discover Property ↗</button>
+</div></article>
+
+<!-- 6 -->
+<article class="property-card" data-type="house" data-location="fes morocco" data-price="380000">
+<div class="property-image">
+<img src="https://z.cdrst.com/foto/hotel-sf/146284ea/granderesp/foto-hotel-14627a40.jpg" alt="Maison Andalouse">
+<span class="tag">HERITAGE</span><button class="favorite-btn">♡</button>
+</div>
+<div class="property-info">
+<span class="location">FES, MOROCCO</span>
+<h3>Maison Andalouse</h3><p class="price">380,000 MAD</p>
+<div class="details"><span>4 Bedrooms</span><span>3 Baths</span><span>280 m²</span></div>
+<button class="details-btn">Discover Property ↗</button>
+</div></article>
+
+<!-- 7 -->
+<article class="property-card" data-type="villa" data-location="agadir morocco" data-price="1350000">
+<div class="property-image">
+<img src="https://adresses-incontournables.madame.lefigaro.fr/wp-content/uploads/AgenceAgadir1.jpg" alt="Villa Soleil">
+<span class="tag">EXCLUSIVE</span><button class="favorite-btn">♡</button>
+</div>
+<div class="property-info">
+<span class="location">AGADIR, MOROCCO</span>
+<h3>Villa Soleil</h3><p class="price">1,350,000 MAD</p>
+<div class="details"><span>5 Bedrooms</span><span>4 Baths</span><span>460 m²</span></div>
+<button class="details-btn">Discover Property ↗</button>
+</div></article>
+
+<!-- 8 -->
+<article class="property-card" data-type="apartment" data-location="casablanca morocco" data-price="550000">
+<div class="property-image">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTafyZZlTkZyE58-r4xqtqLuTah5k8s53zAQ-IdOEZz0R44dGqyyt0bfQmY&s=10" alt="Residence Lumiere">
+<span class="tag">PREMIUM</span><button class="favorite-btn">♡</button>
+</div>
+<div class="property-info">
+<span class="location">CASABLANCA, MOROCCO</span>
+<h3>Residence Lumière</h3><p class="price">550,000 MAD</p>
+<div class="details"><span>3 Bedrooms</span><span>2 Baths</span><span>190 m²</span></div>
+<button class="details-btn">Discover Property ↗</button>
+</div></article>
+
+<!-- 9 -->
+<article class="property-card" data-type="villa" data-location="essaouira morocco" data-price="980000">
+<div class="property-image">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm7zBvXJhULrJSgsHAzBnGpntB4VfnRfcgExpgRMMsvTcR9G3juq3t9jX2&s=10" alt="Villa Medina">
+<span class="tag">PRIVATE COLLECTION</span><button class="favorite-btn">♡</button>
+</div>
+<div class="property-info">
+<span class="location">ESSAOUIRA, MOROCCO</span>
+<h3>Villa Medina</h3><p class="price">980,000 MAD</p>
+<div class="details"><span>4 Bedrooms</span><span>3 Baths</span><span>390 m²</span></div>
+<button class="details-btn">Discover Property ↗</button>
+</div></article>
+
+<!-- 10 -->
+<article class="property-card" data-type="house" data-location="chefchaouen morocco" data-price="290000">
+<div class="property-image">
+<img src="https://maison-monde.com/wp-content/uploads/2015/12/porte-Chefchaouen.jpg" alt="Maison Bleu">
+<span class="tag">CHARMING HOME</span><button class="favorite-btn">♡</button>
+</div>
+<div class="property-info">
+<span class="location">CHEFCHAOUEN, MOROCCO</span>
+<h3>Maison Bleu</h3><p class="price">290,000 MAD</p>
+<div class="details"><span>3 Bedrooms</span><span>2 Baths</span><span>210 m²</span></div>
+<button class="details-btn">Discover Property ↗</button>
+</div></article>
+
+<!-- 11 -->
+<article class="property-card" data-type="villa" data-location="marrakech morocco" data-price="2800000">
+<div class="property-image">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRLhJkRNpmBS6uMMgA0yyy-7Qh6aqNpT-nm9_T2wPdVzJy30_KYqeaCxie&s=10" alt="Villa Imperial">
+<span class="tag">ULTRA LUXURY</span><button class="favorite-btn">♡</button>
+</div>
+<div class="property-info">
+<span class="location">MARRAKECH, MOROCCO</span>
+<h3>Villa Imperial</h3><p class="price">2,800,000 MAD</p>
+<div class="details"><span>7 Bedrooms</span><span>6 Baths</span><span>850 m²</span></div>
+<button class="details-btn">Discover Property ↗</button>
+</div></article>
+
+<!-- 12 -->
+<article class="property-card" data-type="apartment" data-location="rabat morocco" data-price="620000">
+<div class="property-image">
+<img src="https://medias24.com/content/uploads/2022/02/10/ONE-RABAT-SQUARE.jpg" alt="Apartment Elite">
+<span class="tag">CITY LIVING</span><button class="favorite-btn">♡</button>
+</div>
+<div class="property-info">
+<span class="location">RABAT, MOROCCO</span>
+<h3>Apartment Élitaire</h3><p class="price">620,000 MAD</p>
+<div class="details"><span>3 Bedrooms</span><span>2 Baths</span><span>200 m²</span></div>
+<button class="details-btn">Discover Property ↗</button>
+</div></article>
+
+<!-- 13 -->
+<article class="property-card" data-type="house" data-location="tetouan morocco" data-price="420000">
+<div class="property-image">
+<img src="https://medias24.com/content/uploads/2016/05/sofitel0.jpg" alt="Maison Blanca">
+<span class="tag">NEW LISTING</span><button class="favorite-btn">♡</button>
+</div>
+<div class="property-info">
+<span class="location">TETOUAN, MOROCCO</span>
+<h3>Maison Blanca</h3><p class="price">420,000 MAD</p>
+<div class="details"><span>4 Bedrooms</span><span>3 Baths</span><span>310 m²</span></div>
+<button class="details-btn">Discover Property ↗</button>
+</div></article>
+
+<!-- 14 -->
+<article class="property-card" data-type="villa" data-location="Malaga spain" data-price="1950000">
+<div class="property-image">
+<img src="https://www.solvilla.es/storage/properties/sv1992/source-23280592/medium-20261021221146.jpg" alt="Villa Horizon">
+<span class="tag">SEA VIEW</span><button class="favorite-btn">♡</button>
+</div>
+<div class="property-info">
+<span class="location">MALAGA, Spain</span>
+<h3>Villa Horizon</h3><p class="price">1,950,000 MAD</p>
+<div class="details"><span>5 Bedrooms</span><span>4 Baths</span><span>570 m²</span></div>
+<button class="details-btn">Discover Property ↗</button>
+</div></article>
+
+<!-- 15 -->
+<article class="property-card" data-type="apartment" data-location="Rome ITALY" data-price="350000">
+<div class="property-image">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiUpJ_2LWnAMRvQLwI2JvECiR2es4fqIKvUSzPcFcUrQ&s=10" alt="Residence Palm">
+<span class="tag">COASTAL LIVING</span><button class="favorite-btn">♡</button>
+</div>
+<div class="property-info">
+<span class="location">ROME, ITALY</span>
+<h3>Residence Palm</h3><p class="price">350,000 MAD</p>
+<div class="details"><span>2 Bedrooms</span><span>2 Baths</span><span>135 m²</span></div>
+<button class="details-btn">Discover Property ↗</button>
+</div></article>
+
+<!-- 16 -->
+<article class="property-card" data-type="house" data-location="DUBAI UAE" data-price="510000">
+<div class="property-image">
+<img src="https://storage.engageplatform.ai/bhomes/properties/images/EP-0170579/ccj4RJlPB0cbLyuPvDPKX20lNXdUNNlA0u4nx4Zf.png?f=webp&d=828x552&q=70" alt="Maison Riviera">
+<span class="tag">EXCLUSIVE</span><button class="favorite-btn">♡</button>
+</div>
+<div class="property-info">
+<span class="location">DUBAI, UAE</span>
+<h3>Maison Riviera</h3><p class="price">510,000 MAD</p>
+<div class="details"><span>4 Bedrooms</span><span>3 Baths</span><span>330 m²</span></div>
+<button class="details-btn">Discover Property ↗</button>
+</div></article>
+
+<!-- 17 -->
+<article class="property-card" data-type="villa" data-location="ISTANBUL TURKIYE" data-price="3200000">
+<div class="property-image">
+<img src="https://lh3.googleusercontent.com/_bXAGFRpd7UjwhVKCt2F64NwYjZdz6XG56TA0JKj5AHv-7C-N1SuluDzzbQxlWsyPIqfLLtOEx0Zttz2Q1G7G-2_8cStQg-GUjYo=rj-w1440-h700-n-l65" alt="Villa Majestic">
+<span class="tag">ULTRA LUXURY</span><button class="favorite-btn">♡</button>
+</div>
+<div class="property-info">
+<span class="location">ISTANBUL, TURKIYE</span>
+<h3>Villa Majestic</h3><p class="price">3,200,000 MAD</p>
+<div class="details"><span>7 Bedrooms</span><span>6 Baths</span><span>900 m²</span></div>
+<button class="details-btn">Discover Property ↗</button>
+</div></article>
+
+<!-- 18 -->
+<article class="property-card" data-type="apartment" data-location="LONDON ENGLAND" data-price="270000">
+<div class="property-image">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBk6QHxXjzY4IvxwceGKALyGeGQlMR7XrB-DqgRbh73NYss4gZ4jD1w5U&s=10" alt="Residence Fes">
+<span class="tag">CITY COLLECTION</span><button class="favorite-btn">♡</button>
+</div>
+<div class="property-info">
+<span class="location">LONDON, ENGLAND</span>
+<h3>Maison</h3><p class="price">270,000 MAD</p>
+<div class="details"><span>2 Bedrooms</span><span>1 Bath</span><span>120 m²</span></div>
+<button class="details-btn">Discover Property ↗</button>
+</div></article>
+
+<!-- 19 -->
+<article class="property-card" data-type="villa" data-location="IZMIR TURKIYE" data-price="1650000">
+<div class="property-image">
+<img src="https://img.jamesedition.com/listing_images/2026/08/21/13/00/11/5350f0df-e838-4aa9-908f-bb3a621b9873/je/507x312xc.jpg" alt="Villa Atlantic">
+<span class="tag">PRIVATE COLLECTION</span><button class="favorite-btn">♡</button>
+</div>
+<div class="property-info">
+<span class="location">IZMIR, TURKIYE</span>
+<h3>Villa </h3><p class="price">1,650,000 MAD</p>
+<div class="details"><span>5 Bedrooms</span><span>4 Baths</span><span>520 m²</span></div>
+<button class="details-btn">Discover Property ↗</button>
+</div></article>
+
+<!-- 20 -->
+<article class="property-card" data-type="house" data-location="ATHENS GREECE" data-price="890000">
+<div class="property-image">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4bHFD3EPNLKC9AMln5JbIw4GwLfUFR2MQ9-I6ZoSMkjA62dsWq9rfgCIn&s=10" alt="Maison Signature">
+<span class="tag">SIGNATURE HOME</span><button class="favorite-btn">♡</button>
+</div>
+<div class="property-info">
+<span class="location">ATHENS,GREECE</span>
+<h3>Maison Signature</h3><p class="price">890,000 MAD</p>
+<div class="details"><span>5 Bedrooms</span><span>4 Baths</span><span>410 m²</span></div>
+<button class="details-btn">Discover Property ↗</button>
+</div></article>
+      </div>
+
+      <p id="noResults" class="no-results" hidden>
+        No properties found. Try another search.
+      </p>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about section" id="about">
+
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1000"
+          alt="Elegant luxury interior" loading="lazy">
+
+        <span class="image-label">THE VELORA EXPERIENCE</span>
+      </div>
+
+      <div class="about-text">
+        <span class="eyebrow">OUR PHILOSOPHY</span>
+
+        <h2>Not Just a Property.<br>
+          <em>A Timeless Experience.</em>
+        </h2>
+
+        <p>
+          At VELORA, we believe that a home is more than
+          an address. It is a reflection of your vision,
+          your ambitions and your way of life.
+        </p>
+
+        <p>
+          Our curated collection brings together
+          exceptional architecture, distinctive locations
+          and remarkable living experiences.
+        </p>
+
+        <div class="stats">
+          <div>
+            <strong>250+</strong>
+            <span>Exclusive Properties</span>
+          </div>
+          <div>
+            <strong>18+</strong>
+            <span>Global Locations</span>
+          </div>
+          <div>
+            <strong>98%</strong>
+            <span>Client Satisfaction</span>
+          </div>
+        </div>
+
+        <a href="#contact" class="gold-btn">Discover VELORA ↗</a>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services section">
+      <div class="center-heading">
+        <span class="eyebrow">THE VELORA DIFFERENCE</span>
+        <h2>Luxury Without Compromise</h2>
+      </div>
+
+      <div class="service-grid">
+
+        <article class="service-card">
+          <span class="service-number">01</span>
+          <h3>Curated Excellence</h3>
+          <p>
+            Every property is selected with attention
+            to architecture, location and distinction.
+          </p>
+        </article>
+
+        <article class="service-card">
+          <span class="service-number">02</span>
+          <h3>Personal Guidance</h3>
+          <p>
+            A dedicated experience designed around
+            your individual property ambitions.
+          </p>
+        </article>
+
+        <article class="service-card">
+          <span class="service-number">03</span>
+          <h3>Trusted Partnership</h3>
+          <p>
+            Transparent communication and thoughtful
+            support throughout your journey.
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact section" id="contact">
+
+      <div class="contact-text">
+        <span class="eyebrow">YOUR NEXT CHAPTER</span>
+        <h2>Let's Find<br><em>Somewhere Extraordinary.</em></h2>
+        <p>
+          Tell us about your vision. Our team is ready
+          to help you discover your next address.
+        </p>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+
+        <input id="name" type="text"
+          placeholder="Full Name" required>
+
+        <input id="email" type="email"
+          placeholder="Email Address" required>
+
+        <select id="interest" required>
+          <option value="">What are you looking for?</option>
+          <option>Buy a property</option>
+          <option>Rent a property</option>
+          <option>Sell a property</option>
+          <option>Other inquiry</option>
+        </select>
+
+        <textarea id="message" rows="4"
+          placeholder="Tell us about your dream property..."
+          required></textarea>
+
+        <button type="submit" class="gold-btn">
+          Send Inquiry ↗
+        </button>
+
+        <p id="formMessage" aria-live="polite"></p>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div>
+        <a href="#home" class="logo">VELORA<span>.</span></a>
+        <p>Elegance in Every Address.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#properties">Properties</a>
+        <a href="#about">Our Story</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 VELORA. All Rights Reserved.</span>
+      <span>LUXURY REAL ESTATE</span>
+    </div>
+  </footer>
+
+  <!-- PROPERTY MODAL -->
+  <div class="modal" id="propertyModal" aria-hidden="true">
+    <div class="modal-box">
+      <button id="modalClose" class="modal-close" aria-label="Close">×</button>
+
+      <img id="modalImage" src="" alt="Property">
+
+      <div class="modal-info">
+        <span class="eyebrow" id="modalLocation"></span>
+        <h2 id="modalTitle"></h2>
+        <h3 id="modalPrice"></h3>
+        <p id="modalDescription"></p>
+        <a href="#contact" id="modalContact" class="gold-btn">
+          Contact VELORA ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
